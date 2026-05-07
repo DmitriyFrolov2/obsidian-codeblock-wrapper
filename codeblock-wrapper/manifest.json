@@ -1,0 +1,9 @@
+{
+  "id": "codeblock-wrapper",
+  "name": "CodeBlock Wrapper",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Wrap selected text into code blocks with chosen language.",
+  "author": "YourName",
+  "isDesktopOnly": false
+}
